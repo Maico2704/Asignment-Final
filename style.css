@@ -1,0 +1,65 @@
+#cms-header {
+  background-color: #2ecc71;
+  padding: 1.5rem 3rem;
+  margin-bottom: 2rem;
+}
+
+#cms-header h1 {
+  font-size: 1.8rem;
+  margin: 0;
+  font-weight: 700 !important;
+}
+
+h2.fw-bold {
+  font-size: 2rem;
+  color: #333;
+}
+
+h3.fw-bold {
+  font-size: 1.5rem;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+h3.fw-normal {
+  font-size: 1.5rem;
+  font-weight: 500 !important;
+}
+
+.form-control {
+  border-radius: 0.25rem;
+  resize: vertical;
+}
+
+.btn-primary {
+  background-color: #007bff;
+  border-color: #007bff;
+}
+
+.form-text {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+.table {
+  font-size: 0.95rem;
+}
+
+.table th {
+  font-weight: bold;
+  color: #333;
+}
+
+.container-fluid.px-5 {
+  padding-left: 3rem !important;
+  padding-right: 3rem !important;
+}
+
+@media (max-width: 767.98px) {
+
+  .container-fluid.px-5,
+  #cms-header {
+    padding-left: 1rem !important;
+    padding-right: 1rem !important;
+  }
+}

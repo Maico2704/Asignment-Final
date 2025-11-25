@@ -1,0 +1,731 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Elagat</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+</head>
+
+<body>
+  <header>
+    <div class="text-center">
+      <a href="console.html" class="btn btn-primary" target="_blank">To console board</a>
+    </div>
+
+
+    <div class="container pt-3">
+      <nav class="navbar navbar-expand-lg bg-white shadow-sm rounded">
+        <div class="container-fluid">
+          <a class="navbar-brand fw-bold fs-4" href="#">Elagat</a>
+
+          <a class="btn btn-success rounded-pill ms-auto d-lg-none me-3" href="#" role="button">Get Started</a>
+
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbarMenu">
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="mainNavbarMenu">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+              <li class="nav-item">
+                <a class="nav-link" href="#home">Home</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#about">About</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#services">Services</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#portfolio">Portfolio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#team">Team</a>
+              </li>
+              <li class="nav-item dropdown">
+                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                  aria-expanded="false">
+                  Dropdown
+                </a>
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="#">Dropdown link 1</a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">Dropdown link 2</a>
+                  </li>
+                </ul>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="#contact">Contact</a>
+              </li>
+            </ul>
+
+            <a class="btn btn-success rounded-pill d-none d-lg-block ms-3" href="#" role="button">Get Started</a>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="mt-5">
+    <div class="container">
+      <section class="hero-section">
+        <div id="home" class="row align-items-center">
+          <div class="col-12 col-lg-6 order-2 order-lg-1 mt-4 mt-lg-0">
+            <h1 class="display-5 fw-bold">Elegant and creative solutions</h1>
+            <p class="fs-5 text-muted mt-3">
+              We are team of talented designers making websites with Bootstrap
+            </p>
+            <div class="d-flex align-items-center mt-4">
+              <a href="#about" class="btn btn-success rounded-pill px-4 py-2">Get Started</a>
+              <a href="#" class="btn btn-link text-success text-decoration-none ms-3 fw-bold">
+                <i class="bi bi-play-circle fs-3 me-2 align-middle"></i>
+                Watch Video
+              </a>
+            </div>
+          </div>
+
+          <div class="col-12 col-lg-6 order-1 order-lg-2 img-fluid my-5">
+            <img src="./pics/Home.png" alt="Teamwork" class="img-fluid w-100 rounded" />
+          </div>
+        </div>
+      </section>
+
+      <section class="features-section py-5">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-12 col-lg-4">
+              <div class="feature-box p-4 bg-light">
+                <i class="bi bi-activity text-success fs-2 mb-3 d-block"></i>
+                <h3 class="fs-4 fw-bold">Lorem Ipsum</h3>
+                <p class="text-muted">
+                  Voluptatum deleniti atque corrupti quos dolores et quas
+                  molestias excepturi
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <div class="feature-box p-4 bg-light">
+                <i class="bi bi-bounding-box text-success fs-2 mb-3 d-block"></i>
+                <h3 class="fs-4 fw-bold">Sed ut perspici</h3>
+                <p class="text-muted">
+                  Duis aute irure dolor in reprehenderit in voluptate velit
+                  esse cillum dolore
+                </p>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-4">
+              <div class="feature-box p-4 bg-light">
+                <i class="bi bi-calendar-event text-success fs-2 mb-3 d-block"></i>
+                <h3 class="fs-4 fw-bold">Magni Dolores</h3>
+                <p class="text-muted">
+                  Excepteur sint occaecat cupidatat non proident, sunt in
+                  culpa qui officia
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about-section py-5 section-bg-relative">
+        <div class="container">
+          <div class="row align-items-center position-relative" style="z-index: 2">
+            <div class="col-12 text-center mb-4">
+              <p class="text-uppercase fw-bold w-100" style="
+                    font-size: 48px;
+                    letter-spacing: 5px;
+                    color: #e0e0e0;
+                    opacity: 0.4;
+                    z-index: 1;
+                    margin-bottom: -30px;
+                  ">
+                ABOUT US
+              </p>
+              <h2 id="about" class="display-10 fw-bold">ABOUT</h2>
+              <p class="fs-5 text-muted">
+                Necessitatibus eius consequatur ex aliquid fuga eum quidem
+                sint consectetur velit
+              </p>
+            </div>
+
+            <div class="col-12 col-lg-6 order-2 order-lg-1">
+              <img src="./pics/Home.png" alt="About us" class="img-fluid w-100 rounded" />
+            </div>
+
+            <div class="col-12 col-lg-6 order-2 order-lg-2 mt-4 mt-lg-0">
+              <h3 class="fw-bold fs-4">
+                Voluptatem dignissimos provident quasi corporis voluptates sit
+                assumenda.
+              </h3>
+
+              <p class="text-muted fst-italic">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed
+                do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+              </p>
+
+              <ul class="list-unstyled">
+                <li class="d-flex align-items-start mb-2">
+                  <i class="bi bi-check-circle-fill text-success fs-5 me-2"></i>
+                  <span class="text-muted">
+                    Ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                  </span>
+                </li>
+                <li class="d-flex align-items-start mb-2">
+                  <i class="bi bi-check-circle-fill text-success fs-5 me-2"></i>
+                  <span class="text-muted">
+                    Duis aute irure dolor in reprehenderit in voluptate velit.
+                  </span>
+                </li>
+                <li class="d-flex align-items-start mb-2">
+                  <i class="bi bi-check-circle-fill text-success fs-5 me-2"></i>
+                  <span class="text-muted">
+                    Ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                    Duis aute irure dolor in reprehenderit in voluptate
+                    trideta storacalaperda mastiro dolore eu fugiat nulla
+                    pariatur.
+                  </span>
+                </li>
+              </ul>
+
+              <p class="text-muted">
+                Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis
+                aute irure dolor in reprehenderit in voluptate sunt in culpa
+                qui officia deserunt mollit anim id est laborum non proident
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="stats-section py-5">
+        <div class="container">
+          <div class="row g-4">
+            <div class="col-12 col-lg-3">
+              <div class="stat-box p-4 bg-white text-center">
+                <span class="display-4 fw-bold text-success">232</span>
+                <p class="text-muted">Clients</p>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3">
+              <div class="stat-box p-4 bg-white text-center">
+                <span class="display-4 fw-bold text-success">521</span>
+                <p class="text-muted">Projects</p>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3">
+              <div class="stat-box p-4 bg-white text-center">
+                <span class="display-4 fw-bold text-success">1453</span>
+                <p class="text-muted">Hours Support</p>
+              </div>
+            </div>
+
+            <div class="col-12 col-lg-3">
+              <div class="stat-box p-4 bg-white text-center">
+                <span class="display-4 fw-bold text-success">32</span>
+                <p class="text-muted">Workers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services-section py-5 bg-light">
+        <div class="container">
+          <div class="row justify-content-center text-center mb-4">
+            <div class="col-lg-8">
+              <p class="text-uppercase fw-bold w-100" style="
+                    font-size: 45px;
+                    letter-spacing: 5px;
+                    color: #e0e0e0;
+                    opacity: 0.4;
+                    z-index: 1;
+                    margin-bottom: -30px;
+                  ">
+                SERVICES
+              </p>
+              <h2 id="services" class="display-10 fw-bold">SERVICES</h2>
+              <p class="fs-5 text-muted">
+                Necessitatibus eius consequatur ex aliquid fuga eum quidem
+                sint consectetur veilt
+              </p>
+            </div>
+          </div>
+
+          <div class="row g-4" id="landing-services-list">
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="portfolio py-5">
+        <div class="container">
+          <div class="container">
+            <div class="section-title text-center position-relative py-5 mb-4">
+              <p class="text-uppercase fw-bold w-100" style="
+                    font-size: 45px;
+                    letter-spacing: 5px;
+                    color: #e0e0e0;
+                    opacity: 0.4;
+                    z-index: 1;
+                    margin-bottom: -30px;
+                  ">
+                Portfolio
+              </p>
+              <h2 class="fw-bold text-uppercase text-dark">Portfolio</h2>
+              <p class="text-muted mt-3">
+                Necessitatibus eius consequatur ex aliquid fuga eum quidem
+                sint consectetur velit
+              </p>
+            </div>
+          </div>
+
+          <div class="col-lg-12 d-flex justify-content-center mb-5">
+            <ul id="portfolio-flters" class="list-unstyled d-flex justify-content-center">
+              <li class="mx-1 mx-lg-3 fw-bold text-success">ALL</li>
+              <li class="mx-1 mx-lg-3 fw-bold text-dark">APP</li>
+              <li class="mx-1 mx-lg-3 fw-bold text-dark">PRODUCT</li>
+              <li class="mx-1 mx-lg-3 fw-bold text-dark">BRANDING</li>
+              <li class="mx-1 mx-lg-3 fw-bold text-dark">BOOKS</li>
+            </ul>
+          </div>
+          <div class="row gy-4 portfolio-container">
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P1.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P2.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P3.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P4.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P5.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P6.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P7.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P8.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P9.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P10.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P11.jpg" class="img-fluid" />
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 portfolio-item">
+              <div class="portfolio-wrap shadow-sm">
+                <img src="./pics/P12.jpg" class="img-fluid" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="py-5" style="background-color: #f9f9f9">
+        <div class="container text-center py-5">
+          <div class="position-relative mb-5">
+            <p class="text-uppercase fw-bold w-100" style="
+                  font-size: 48px;
+                  letter-spacing: 5px;
+                  color: #e0e0e0;
+                  opacity: 0.4;
+                  z-index: 1;
+                  margin-bottom: -30px;
+                ">
+              TESTIMONIALS
+            </p>
+            <h2 class="text-uppercase fw-bold" style="font-size: 2rem; color: #495057; margin-top: 0">
+              TESTIMONIALS
+            </h2>
+          </div>
+
+          <p class="mb-5" style="color: #6c757d">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+            consectetur velit
+          </p>
+
+          <div class="row justify-content-center g-4 pb-5" id="landing-testimonials-list">
+          </div>
+          </div>
+      </section>
+
+      <section class="call-to-action py-5 text-white text-center" style="background-color: #28a745">
+        <div class="container">
+          <h2 class="display-5 fw-bold mb-3">Call To Action</h2>
+          <p class="fs-5 mb-4 px-lg-5">
+            Duis aute irure dolor in reprehenderit in voluptate velit esse
+            cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat
+            cupidatat non proident, sunt in culpa qui officia deserunt mollit
+            anim id est laborum.
+          </p>
+          <a href="#" class="btn btn-outline-light rounded-pill px-4 py-2">Call To Action</a>
+        </div>
+      </section>
+
+      <section class="py-5 bg-white">
+        <div id="team" class="container">
+          <div class="text-center mb-5 position-relative">
+            <p class="text-uppercase fw-bold w-100" style="
+                  font-size: 48px;
+                  letter-spacing: 5px;
+                  color: #e0e0e0;
+                  opacity: 0.4;
+                  z-index: 1;
+                  margin-bottom: -30px;
+                ">
+              TEAM
+            </p>
+
+            <h2 class="display-10 fw-bold text-dark mt-0 mb-3 position-relative" style="z-index: 2; font-size: 27px">
+              TEAM
+            </h2>
+
+            <p class="fs-5 text-muted mx-auto" style="max-width: 700px">
+              Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+              consectetur velit
+            </p>
+          </div>
+
+          <div class="row justify-content-center g-5">
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="position-relative">
+                <img src="./pics/Te1.png" alt="Walter White" class="img-fluid w-100" />
+
+                <div class="position-absolute start-0 end-0 bg-white px-2 py-3 shadow-sm"
+                  style="bottom: -43px; margin: 0 10px">
+                  <div class="d-flex justify-content-between align-items-end">
+                    <div class="text-start">
+                      <h5 class="fw-bold mb-0 text-dark">Walter White</h5>
+                      <hr class="my-1 border-secondary" style="
+                            width: 55px;
+                            opacity: 0.5;
+                            margin-left: 0 !important;
+                          " />
+                      <p class="small text-muted mb-0">
+                        Chief Executive Officer
+                      </p>
+                    </div>
+
+                    <div class="d-flex">
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-x-twitter"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-facebook-f"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-instagram"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="position-relative">
+                <img src="./pics/Te2.png" alt="Sarah Jhonson" class="img-fluid w-100" />
+
+                <div class="position-absolute start-0 end-0 bg-white px-2 py-3 shadow-sm"
+                  style="bottom: -43px; margin: 0 10px">
+                  <div class="d-flex justify-content-between align-items-end">
+                    <div class="text-start">
+                      <h5 class="fw-bold mb-0 text-dark">Sarah Jhonson</h5>
+                      <hr class="my-1 border-secondary" style="
+                            width: 50px;
+                            opacity: 0.5;
+                            margin-left: 0 !important;
+                          " />
+                      <p class="small text-muted mb-0">Product Manager</p>
+                    </div>
+                    <div class="d-flex">
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-x-twitter"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-facebook-f"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-instagram"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="col-lg-4 col-md-6 col-12">
+              <div class="position-relative">
+                <img src="./pics/Te3.png" alt="William Anderson" class="img-fluid w-100" />
+
+                <div class="position-absolute start-0 end-0 bg-white px-2 py-3 shadow-sm"
+                  style="bottom: -43px; margin: 0 10px">
+                  <div class="d-flex justify-content-between align-items-end">
+                    <div class="text-start">
+                      <h5 class="fw-bold mb-0 text-dark">William Anderson</h5>
+                      <hr class="my-1 border-secondary" style="
+                            width: 70px;
+                            opacity: 0.5;
+                            margin-left: 0 !important;
+                          " />
+                      <p class="small text-muted mb-0">CTO</p>
+                    </div>
+                    <div class="d-flex">
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-x-twitter"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-facebook-f"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-instagram"></i></a>
+                      <a href="#" class="text-muted ms-2"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+    <section id="contact" class="contact py-5" style="background-color: #f8f9fa">
+      <div class="container">
+        <div class="text-center mb-5">
+          <p class="text-uppercase fw-bold w-100" style="
+                font-size: 48px;
+                letter-spacing: 5px;
+                color: #e0e0e0;
+                opacity: 0.4;
+                z-index: 1;
+                margin-bottom: -30px;
+              ">
+            CONTACT
+          </p>
+          <h2 class="display-10 fw-bold">CONTACT</h2>
+          <p class="text-muted small">
+            Necessitatibus eius consequatur ex aliquid fuga eum quidem sint
+            consectetur velit
+          </p>
+        </div>
+
+        <div class="row g-4">
+          <div class="col-lg-5">
+            <div class="info-container p-4 bg-white shadow-sm border h-100">
+              <div class="info-item d-flex align-items-start mb-4">
+                <i class="bi bi-geo-alt text-success fs-4 me-3"></i>
+                <div>
+                  <strong>Address</strong><br />
+                  <span class="text-muted small">A108 Adam Street, New York, NY 535022</span>
+                </div>
+              </div>
+
+              <div class="info-item d-flex align-items-start mb-4">
+                <i class="bi bi-telephone text-success fs-4 me-3"></i>
+                <div>
+                  <strong>Call Us</strong><br />
+                  <span class="text-muted small">+1 5589 55488 55</span>
+                </div>
+              </div>
+
+              <div class="info-item d-flex align-items-start mb-4">
+                <i class="bi bi-envelope text-success fs-4 me-3"></i>
+                <div>
+                  <strong>Email Us</strong><br />
+                  <span class="text-muted small">info@example.com</span>
+                </div>
+              </div>
+              <div class="rounded shadow-sm overflow-hidden" style="height: 250px">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d12215.228959883068!2d-74.01401098819831!3d40.70592745566887!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a22a3bda30d%3A0xb89d1fe6bc499443!2sDowntown.%20Conference%20Center!5e0!3m2!1svi!2s!4v1763391101527!5m2!1svi!2s"
+                  width="100%" height="100%" style="border: 0" allowfullscreen="" loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade">
+                </iframe>
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form class="p-4 bg-white shadow-sm border h-100 d-flex flex-column">
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label for="name" class="form-label small text-muted">Your Name</label>
+                  <input type="text" class="form-control" id="name" required />
+                </div>
+                <div class="col-md-6">
+                  <label for="email" class="form-label small text-muted">Your Email</label>
+                  <input type="email" class="form-control" id="email" required />
+                </div>
+                <div class="col-12 mt-3">
+                  <label for="subject" class="form-label small text-muted">Subject</label>
+                  <input type="text" class="form-control" id="subject" />
+                </div>
+                <div class="col-12 mt-3">
+                  <label for="message" class="form-label small text-muted">Message</label>
+                  <textarea class="form-control" id="message" rows="5" required></textarea>
+                </div>
+              </div>
+              <div class="text-center mt-auto pt-3">
+                <button type="submit" class="btn btn-success rounded-pill px-5 py-2">
+                  Send Message
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-white pt-5">
+    <div class="container">
+      <div class="text-center my-5 py-4 border-top" style="background-color: #44444408">
+        <h2 class="display-10 fw-bold text-secondary mb-3">
+          Join Our Newsletter
+        </h2>
+        <p class="text-muted small mb-4">
+          Subscribe to our newsletter and receive the latest news about our
+          products and services!
+        </p>
+
+        <div class="position-relative d-inline-block" style="max-width: 420px; width: 100%">
+          <input type="email" class="form-control rounded-pill" required style="
+                height: 56px;
+                padding-right: 170px;
+                box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+              " />
+          <button
+            class="btn text-white fw-semibold position-absolute top-0 end-0 h-100 d-flex align-items-center justify-content-center rounded-pill m-0"
+            style="
+                background: linear-gradient(135deg, #48bb78, #38a169);
+                width: 156px;
+                height: calc(100%);
+                margin: 6px;
+                padding: 0;
+                font-size: 1rem;
+                border: none;
+              " onmouseover="this.style.background='linear-gradient(135deg, #38a169, #2f855a)'"
+            onmouseout="this.style.background='linear-gradient(135deg, #48bb78, #38a169)'">
+            Subscribe
+          </button>
+        </div>
+      </div>
+
+      <div class="row g-4 pb-4 border-bottom">
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Elegat</h5>
+          <p class="small text-muted">
+            A108 Adam Street<br />
+            New York, NY 535022
+          </p>
+          <p class="small text-muted">
+            <strong>Phone:</strong> +1 5589 55488 55<br />
+            <strong>Email:</strong> info@example.com
+          </p>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Useful Links</h5>
+          <ul class="list-unstyled small">
+            <li>
+              <a href="#" class="text-muted text-decoration-none">Home</a>
+            </li>
+            <li>
+              <a href="#" class="text-muted text-decoration-none">About us</a>
+            </li>
+            <li>
+              <a href="#" class="text-muted text-decoration-none">Services</a>
+            </li>
+            <li>
+              <a href="#" class="text-muted text-decoration-none">Terms of service</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Our Services</h5>
+          <ul class="list-unstyled small">
+            <li>
+              <a href="#" class="text-muted text-decoration-none">Web Design</a>
+            </li>
+            <li>
+              <a href="#" class="text-muted text-decoration-none">Web Development</a>
+            </li>
+            <li>
+              <a href="#" class="text-muted text-decoration-none">Product Management</a>
+            </li>
+            <li>
+              <a href="#" class="text-muted text-decoration-none">Marketing</a>
+            </li>
+          </ul>
+        </div>
+        <div class="col-md-3">
+          <h5 class="fw-bold mb-3">Follow Us</h5>
+          <p class="text-muted small">
+            Cras fermentum odio eu feugiat lide par naso tierra videa magna
+            derita valies
+          </p>
+          <div class="d-flex gap-3">
+            <a href="#" class="text-muted"><i class="bi bi-twitter fs-5"></i></a>
+            <a href="#" class="text-muted"><i class="bi bi-facebook fs-5"></i></a>
+            <a href="#" class="text-muted"><i class="bi bi-instagram fs-5"></i></a>
+            <a href="#" class="text-muted"><i class="bi bi-linkedin fs-5"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <div class="text-center py-4">
+        <p class="small text-muted mb-0">
+          © Copyright <strong>Elegat</strong>. All Rights Reserved<br />
+          Designed by
+          <a href="#" class="text-muted text-decoration-none">#anhtus</a>
+          Distributed by
+          <a href="#" class="text-muted text-decoration-none">FSA</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
